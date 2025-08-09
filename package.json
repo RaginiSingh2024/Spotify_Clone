@@ -1,0 +1,38 @@
+{
+  "name": "spotify-clone",
+  "version": "1.0.0",
+  "description": "A modern, responsive Spotify web application clone built with HTML, CSS, and JavaScript",
+  "main": "index.html",
+  "scripts": {
+    "start": "open index.html",
+    "dev": "python3 -m http.server 8000",
+    "serve": "npx http-server -p 8000 -o"
+  },
+  "keywords": [
+    "spotify",
+    "clone",
+    "music-player",
+    "web-app",
+    "html",
+    "css",
+    "javascript",
+    "responsive",
+    "dark-theme"
+  ],
+  "author": "Spotify Clone Developer",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/spotify-clone.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/spotify-clone/issues"
+  },
+  "homepage": "https://github.com/yourusername/spotify-clone#readme",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+} 
